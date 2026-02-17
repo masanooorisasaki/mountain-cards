@@ -10,7 +10,7 @@ export default function Layout() {
   return (
     <div className="min-h-screen pb-20 bg-slate-50">
       <header className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-4 py-3 shadow-md">
-        <h1 className="text-lg font-bold tracking-wide">🏔️ 山カードコレクション</h1>
+        <h1 className="text-lg font-bold tracking-wide">🏔️ 山トレーディングカード</h1>
       </header>
 
       <main className="max-w-lg mx-auto px-4 py-4">

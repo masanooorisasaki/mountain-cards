@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 min-h-screen m-0;
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', system-ui, sans-serif;
+  }
+}
+
+/* SSR card shimmer animation */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes rainbow-border {
+  0% { border-color: #ffd700; }
+  25% { border-color: #ff6b6b; }
+  50% { border-color: #a855f7; }
+  75% { border-color: #3b82f6; }
+  100% { border-color: #ffd700; }
+}
+
+@keyframes float-in {
+  0% { transform: scale(0.3) rotateY(180deg); opacity: 0; }
+  60% { transform: scale(1.1) rotateY(0deg); opacity: 1; }
+  100% { transform: scale(1) rotateY(0deg); opacity: 1; }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(255, 215, 0, 0.6); }
+}
+
+.card-shimmer {
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 215, 0, 0.15) 40%,
+    rgba(255, 215, 0, 0.3) 50%,
+    rgba(255, 215, 0, 0.15) 60%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+.card-rainbow-border {
+  animation: rainbow-border 3s linear infinite;
+}
+
+.card-float-in {
+  animation: float-in 0.8s ease-out forwards;
+}
+
+.card-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

@@ -73,11 +73,11 @@ export default function MountainList({ climbedIds, onSelect }: MountainListProps
                   : 'border-gray-200 bg-white'
               }`}
             >
-              <span className="text-2xl">{climbed ? '🏔️' : '❓'}</span>
+              <span className="text-2xl">{climbed ? '🏔️' : '⛰️'}</span>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
                   <span className={`font-bold text-sm ${climbed ? config.textColor : 'text-gray-700'}`}>
-                    {climbed ? mountain.name : '???'}
+                    {mountain.name}
                   </span>
                   <span
                     className={`inline-block px-1.5 py-0.5 rounded text-[10px] text-white ${config.badgeBg}`}
